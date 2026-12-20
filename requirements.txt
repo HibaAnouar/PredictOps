@@ -1,0 +1,10 @@
+# Everything: core ML + tracking, explanations, API, dashboard and tests.
+-r requirements-core.txt
+shap==0.54.1
+mlflow==3.18.2
+fastapi==0.168.3
+uvicorn==0.58.0
+pydantic==2.14.4
+streamlit==1.68.0
+pytest==9.2.0
+httpx==0.29.0

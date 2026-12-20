@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Recreated by python -m src.data_loader
+data/raw/*
+data/processed/*
+
+# Recreated by python -m src.train (metadata.json is kept for reference)
+models/*.joblib
+mlflow.db
+mlruns/
+
+# Secrets (none are needed by this project)
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml

@@ -1,0 +1,9 @@
+# Docker image only. xgboost-cpu is the small CPU build of xgboost (Linux).
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+xgboost-cpu==3.4.1
+joblib==1.6.0
+fastapi==0.168.3
+uvicorn==0.58.0
+pydantic==2.14.4

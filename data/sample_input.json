@@ -1,0 +1,7 @@
+{
+  "observations": [
+    {"product_type": "M", "air_temperature": 300.5, "process_temperature": 310.2, "rotational_speed": 1450, "torque": 48.5, "tool_wear": 185},
+    {"product_type": "L", "air_temperature": 302.6, "process_temperature": 311.0, "rotational_speed": 1329, "torque": 48.6, "tool_wear": 30},
+    {"product_type": "H", "air_temperature": 298.1, "process_temperature": 308.6, "rotational_speed": 1551, "torque": 42.8, "tool_wear": 0}
+  ]
+}

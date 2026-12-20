@@ -1,0 +1,108 @@
+{
+  "default": {
+    "threshold": 0.5,
+    "accuracy": 0.9946666666666667,
+    "precision": 1.0,
+    "recall": 0.8431372549019608,
+    "f1": 0.9148936170212766,
+    "average_precision": 0.9167476512219873,
+    "roc_auc": 0.9890932218297948,
+    "tn": 1449,
+    "fp": 0,
+    "fn": 8,
+    "tp": 43,
+    "cost_eur": 40000
+  },
+  "selected": {
+    "threshold": 0.03,
+    "accuracy": 0.9266666666666666,
+    "precision": 0.3096774193548387,
+    "recall": 0.9411764705882353,
+    "f1": 0.46601941747572817,
+    "average_precision": 0.9167476512219873,
+    "roc_auc": 0.9890932218297948,
+    "tn": 1342,
+    "fp": 107,
+    "fn": 3,
+    "tp": 48,
+    "cost_eur": 25700
+  },
+  "ap_interval": [
+    0.8433856236831758,
+    0.9729655872590557
+  ],
+  "recall_interval": [
+    0.8620689655172413,
+    1.0
+  ],
+  "by_mode": [
+    {
+      "mode": "TWF",
+      "failures": 8,
+      "caught": 5
+    },
+    {
+      "mode": "HDF",
+      "failures": 18,
+      "caught": 18
+    },
+    {
+      "mode": "PWF",
+      "failures": 13,
+      "caught": 13
+    },
+    {
+      "mode": "OSF",
+      "failures": 15,
+      "caught": 15
+    },
+    {
+      "mode": "RNF",
+      "failures": 0,
+      "caught": 0
+    },
+    {
+      "mode": "none recorded",
+      "failures": 0,
+      "caught": 0
+    }
+  ],
+  "medians": [
+    {
+      "outcome": "FN",
+      "rows": 3,
+      "air_temperature": "298.4",
+      "process_temperature": "308.9",
+      "rotational_speed": "1692.0",
+      "torque": "29.0",
+      "tool_wear": "200.0"
+    },
+    {
+      "outcome": "FP",
+      "rows": 107,
+      "air_temperature": "301.0",
+      "process_temperature": "310.5",
+      "rotational_speed": "1451.0",
+      "torque": "44.5",
+      "tool_wear": "208.0"
+    },
+    {
+      "outcome": "TN",
+      "rows": 1342,
+      "air_temperature": "299.8",
+      "process_temperature": "310.0",
+      "rotational_speed": "1504.0",
+      "torque": "40.1",
+      "tool_wear": "102.0"
+    },
+    {
+      "outcome": "TP",
+      "rows": 48,
+      "air_temperature": "300.8",
+      "process_temperature": "310.3",
+      "rotational_speed": "1355.5",
+      "torque": "55.8",
+      "tool_wear": "171.0"
+    }
+  ]
+}
